@@ -17469,6 +17469,14 @@
         "qty": 8,
         "reason": "销售确认从 SO 删除",
         "cancelled_at": "2026-11-16T01:57:30"
+      },
+      "0020PM0037828__BOBO22-GN": {
+        "order": "0020PM0037828",
+        "sku": "BOBO22-GN",
+        "product": "MINI/MOE SILENT CRSTL RUN WHEEL LG 8.5-Green",
+        "qty": 40,
+        "reason": "销售确认从 SO 删除",
+        "cancelled_at": "2026-12-03T02:16:46"
       }
     },
     "sps_lines_seen_in_followup": {}
