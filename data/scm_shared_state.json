@@ -16833,6 +16833,11 @@
   ],
   "operation_log": [
     {
+      "time": "2026-12-03T02:19:06",
+      "action": "上传 Follow Up",
+      "detail": "SCM Follow Up V2.0.2.xlsx"
+    },
+    {
       "time": "2026-12-03T02:18:03",
       "action": "删除 SPS 确认批次",
       "detail": "2026-12-01T01:32:48"
