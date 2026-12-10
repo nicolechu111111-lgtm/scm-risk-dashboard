@@ -16553,6 +16553,14 @@
         "qty": 40,
         "reason": "销售确认从 SO 删除",
         "cancelled_at": "2026-12-03T02:16:46"
+      },
+      "32747095__R-71": {
+        "order": "32747095",
+        "sku": "R-71",
+        "product": "MMO-STARFISH CASTLE",
+        "qty": 40,
+        "reason": "销售确认从 SO 删除",
+        "cancelled_at": "2026-12-10T05:03:37"
       }
     },
     "sps_lines_seen_in_followup": {}
