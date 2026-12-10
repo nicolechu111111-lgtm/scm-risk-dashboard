@@ -16845,6 +16845,11 @@
   ],
   "operation_log": [
     {
+      "time": "2026-12-10T05:03:40",
+      "action": "标记 SPS SKU 已取消",
+      "detail": "32747095 / R-71 / 销售确认从 SO 删除"
+    },
+    {
       "time": "2026-12-10T05:02:22",
       "action": "上传 Follow Up",
       "detail": "SCM Follow Up V2.0.2 (7).xlsx"
